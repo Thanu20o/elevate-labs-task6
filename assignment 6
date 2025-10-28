@@ -1,0 +1,73 @@
+Create a Strong Password and Evaluate Its Strength.
+
+step 1:.Create multiple passwords with varying complexity and create the passwords with using uppercase, lowercase, numbers, symbols, and length variations.
+and these are the passwords i created for this task.
+
+123456789
+thanu@123
+@rB2$Qf9^eH7!vTz
+PassWord2025 
+2025@123CY
+CYBERSECURITYstudent@123
+1234thanu@$$$
+
+step 2:Test each password on password strength checker.
+you can use any online tool for the password strength checker there are many tools  i used Security.org How Secure Is My Password?
+https://www.security.org/how-secure-is-my-password/
+
+step 3:Note scores and feedback from the tool.
+123456789 -Your password would be cracked Instantly.
+thanu@123 -  It would take a computer about 16 hours to crack your password
+@rB2$Qf9^eH7!vTz -It would take a computer about 1 trillion years to crack your password
+PassWord2025 -It would take a computer about 2 thousand years to crack your password
+2025@123CY - It would take a computer about 1 month to crack your password
+CYBERSECURITYstudent@123 - It would take a computer about 1 octillion years to crack your password
+1234thanu@$$$ - It would take a computer about 12 thousand years to crack your password
+
+-->Identify best practices for creating strong passwords.
+-Use a mix of character types.
+-Increase password length.
+-Avoid dictionary words or personal info.
+-Use passphrases.
+-Avoid repetition or predictable patterns.
+-Don’t reuse passwords across multiple sites.
+-Use a password manager.
+-Enable two-factor authentication (2FA).
+
+-->Write down tips learned from the evaluation.
+-Password strength tools like Security.org How Secure Is My Password? highlight weaknesses such as short length, lack of symbols, or repeated patterns.
+-Adding just a few extra characters or symbols can significantly increase strength scores.
+-Randomness is key — predictable substitutions like Pa$$word are still weak.
+-Balance strength with memorability — a long passphrase can be more secure and easier to remember than a short, complex one.
+-Regularly review and update passwords to maintain strong security hygiene.
+
+-->Research common password attacks.
+1 Brute-Force Attack:
+In this method, attackers try all possible combinations of characters until the correct password is found.
+-Weak passwords (short or simple ones like “12345” or “password”) can be cracked in seconds.
+-The more complex and longer a password is, the more time and computing power it takes to break it.
+
+2 Dictionary Attack:
+This attack uses a predefined list of common words or phrases — such as names, dictionary words, or leaked passwords — to guess passwords.
+
+3 Hybrid Attack:
+Combines dictionary and brute-force methods — attackers start with a wordlist but also try variations like adding numbers or symbols (e.g., Password123!).
+
+4 Credential Stuffing:
+Attackers use leaked usernames and passwords from one service to attempt logins on other platforms.
+-This is why reusing passwords is dangerous.
+
+5 Phishing Attacks:
+Instead of cracking passwords technically, attackers trick users into revealing passwords through fake websites or emails.
+
+--> how password complexity affects security.
+--Length = Strength:
+Each additional character increases the number of possible combinations, making brute-force attacks exponentially harder.
+--Character Variety Matters:
+Using uppercase, lowercase, numbers, and symbols increases the complexity and reduces predictability.
+--Randomness Is Key:
+Passwords that don’t follow patterns are harder for algorithms or attackers to predict.
+--Avoiding Real Words Prevents Dictionary Success:
+Passwords that are random strings or passphrases won’t be found in any dictionary file.
+--Complex Passwords Increase Attack Time:
+A strong password can take years or even centuries to crack using brute-force, compared to seconds for weak ones.
